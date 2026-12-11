@@ -10,10 +10,10 @@ map nvim neovim
 # do not pretend that vim supplies /usr/bin/vi (its archive does not).
 optional vi
 # Stable compositor/plugin/Quickshell pairing reviewed for released 4.5.
-required hyprland=0.56.2-7
-required aquamarine=0.15.1-1.3
-required omarchy-hyprland-titlebars=0.2.2-2
-required quickshell=0.3.2.r7.g2b4501a-1
+required hyprland=0.57.2-12.1
+required aquamarine=0.16.0-1.4
+required omarchy-hyprland-titlebars=0.7.4-1.1
+required quickshell=0.3.2.r7.g2b4501a-15
 # Lazy tool declarations must never reach an old mise.
 required mise-bin>=2026.10.11
 required archlinuxarm-keyring

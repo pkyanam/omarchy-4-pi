@@ -736,9 +736,9 @@ audit_packages=(
 for package in "${audit_packages[@]}"; do
   case $package in
     omarchy|omarchy-settings) version=4.5.0.pi4.1-1 ;;
-    hyprland) version=0.56.2-7 ;;
-    omarchy-hyprland-titlebars) version=0.2.2-2 ;;
-    quickshell) version=0.3.2.r7.g2b4501a-1 ;;
+    hyprland) version=0.57.2-12.1 ;;
+    omarchy-hyprland-titlebars) version=0.7.4-1.1 ;;
+    quickshell) version=0.3.2.r7.g2b4501a-15 ;;
     mise-bin) version=2026.11.2-1 ;;
     *) version=1.0-1 ;;
   esac

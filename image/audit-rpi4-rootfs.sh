@@ -377,9 +377,9 @@ for package in \
 done
 require_package_version omarchy 4.5.0.pi4.1-1
 require_package_version omarchy-settings 4.5.0.pi4.1-1
-require_package_version hyprland 0.56.2-7
-require_package_version omarchy-hyprland-titlebars 0.2.2-2
-require_package_version quickshell 0.3.2.r7.g2b4501a-1
+require_package_version hyprland 0.57.2-12.1
+require_package_version omarchy-hyprland-titlebars 0.7.4-1.1
+require_package_version quickshell 0.3.2.r7.g2b4501a-15
 for unwanted in 00-omarchy-hooks.conf omarchy_hooks.conf thunderbolt_module.conf omarchy_vconsole.conf i2c_hid_of_module.conf; do
   if [[ -e $root/etc/mkinitcpio.conf.d/$unwanted ]]; then
     fail "generic ARM boot fragment $unwanted is absent"
